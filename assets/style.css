@@ -85,3 +85,15 @@ body{background:radial-gradient(ellipse at 78% 4%,rgba(111,65,145,.17),transpare
 .button-outline{border:1px solid rgba(255,255,255,.34);color:#fff;background:rgba(255,255,255,.06)}
 .button-outline:hover{border-color:var(--pink);background:rgba(255,255,255,.1)}
 @media(max-width:520px){.app-specs{grid-template-columns:1fr}.install-guide{border-radius:18px;padding:23px 19px}.install-guide ol{font-size:12px}}
+
+.plan-options{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:28px 0 18px}
+.plan-option{min-width:0;padding:23px 18px;border:1px solid rgba(245,161,211,.2);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015));transition:transform .22s ease,border-color .22s ease}
+.plan-option:hover{transform:translateY(-4px);border-color:rgba(245,161,211,.55)}
+.plan-option>span,.plan-option h3,.plan-option strong,.plan-option small{display:block}
+.plan-option>span{font-size:9px;letter-spacing:1.5px;color:var(--pink)}
+.plan-option h3{font-size:17px;margin:13px 0 8px}
+.plan-option strong{font-size:clamp(24px,3vw,34px);letter-spacing:-1px;color:#fff}
+.plan-option small{margin-top:5px;color:#b8a9c2;font-size:11px}
+.plan-option-featured{background:linear-gradient(145deg,rgba(245,161,211,.16),rgba(184,160,255,.10));border-color:rgba(245,161,211,.48)}
+@media(max-width:900px){.plan-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.plan-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.plan-option{padding:19px 14px}.plan-option:last-child{grid-column:1/-1}}
