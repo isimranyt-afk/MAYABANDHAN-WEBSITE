@@ -69,3 +69,19 @@ body{background:radial-gradient(ellipse at 78% 4%,rgba(111,65,145,.17),transpare
 @media(max-width:800px){.hero{min-height:auto}.hero h1{letter-spacing:-2.8px}.feature-card{border-radius:17px}.royale-panel{border-radius:22px}}
 @media(max-width:520px){.hero{padding-top:62px}.hero h1{letter-spacing:-2.2px}.hero-art{margin-top:35px}.feature-card{padding:26px}.plan-card{border-radius:17px}.download-panel{border-radius:22px}.support-item{padding:21px 4px}}
 @media(prefers-reduced-motion:reduce){.ambient,.royale-orb{animation:none}}
+
+/* Verified app feature and Android install details */
+.install-guide{margin:22px auto 0;padding:clamp(24px,4vw,42px);max-width:900px;border:1px solid rgba(245,161,211,.24);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(184,160,255,.035))}
+.install-guide h3{font-size:clamp(24px,3vw,34px);margin:10px 0 20px;letter-spacing:-.7px}
+.install-guide ol{margin:0;padding-left:22px;color:#cbbfd2;font-size:13px;line-height:2}
+.install-guide li{padding:5px 0 5px 5px}
+.install-guide strong{color:#fff}
+.app-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:25px}
+.app-specs div{padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:#ffffff08}
+.app-specs span,.app-specs b{display:block}
+.app-specs span{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#b8a9c2;margin-bottom:7px}
+.app-specs b{font-size:13px;color:#fff}
+.install-note{margin:18px 0 0;color:#a99db6;font-size:11px;line-height:1.85}
+.button-outline{border:1px solid rgba(255,255,255,.34);color:#fff;background:rgba(255,255,255,.06)}
+.button-outline:hover{border-color:var(--pink);background:rgba(255,255,255,.1)}
+@media(max-width:520px){.app-specs{grid-template-columns:1fr}.install-guide{border-radius:18px;padding:23px 19px}.install-guide ol{font-size:12px}}
