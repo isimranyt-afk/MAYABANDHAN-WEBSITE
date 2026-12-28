@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://isimranyt-afk.github.io/MAYABANDHAN-WEBSITE/sitemap.xml
