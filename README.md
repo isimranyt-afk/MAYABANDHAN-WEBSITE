@@ -17,7 +17,7 @@ Premium, responsive website for MAYABANDHAN, maintained in a repository separate
 ## Live app and Android availability
 - Live MAYABANDHAN app: https://mayabandhan.onrender.com/
 - The web app can be installed on Android as a PWA through Chrome.
-- The Android wrapper source currently declares minSdk 23 (Android 6.0+) and versionName 1.0.2. Its automated build currently produces a debug APK, not a signed public release. The website therefore does not expose that debug artifact as an official APK download.
+- The Android wrapper source currently declares minSdk 23 (Android 6.0+) and versionName 1.0.3 (versionCode 4). Its automated build currently produces a verified debug APK, not a signed public release. The Android workflow is ready to build a signed release once the four private signing secrets are configured in GitHub Actions. The website therefore does not expose that debug artifact as an official APK download.
 - The Android wrapper loads the hosted app and requires an internet connection.
 
 ## Current subscription configuration
